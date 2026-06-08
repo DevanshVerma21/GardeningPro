@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "title": "G. Paysagement | Premium Landscaping Services",
+    "description": "Professional landscaping services for Canadian homeowners. Lawn maintenance, garden design, paver walkways, and seasonal cleanup.",
+    "keywords": "landscaping, lawn care, garden maintenance, paver installation, hedge trimming, Canada"
+  },
+  "nav": {
+    "services": "Services",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "bookNow": "Get a Quote",
+    "languageToggle": "FR"
+  },
+  "hero": {
+    "badge": "Premium Landscaping Since 2015",
+    "titleLine1": "Transform Your",
+    "titleHighlight": "Outdoor Space",
+    "titleLine2": "Into a Living Masterpiece",
+    "description": "Expert landscaping services tailored to Canadian homes. From lush lawns to elegant walkways, we bring your outdoor vision to life with precision and care.",
+    "ctaPrimary": "Book a Consultation",
+    "ctaSecondary": "View Our Work",
+    "stats": {
+      "years": "10+",
+      "yearsLabel": "Years Experience",
+      "projects": "500+",
+      "projectsLabel": "Projects Completed",
+      "rating": "5.0",
+      "ratingLabel": "Star Rating",
+      "clients": "350+",
+      "clientsLabel": "Happy Clients"
+    }
+  },
+  "services": {
+    "badge": "What We Offer",
+    "title": "Our Professional Services",
+    "description": "From routine maintenance to complete landscape transformations, we deliver exceptional quality at every level.",
+    "items": {
+      "lawn": {
+        "title": "Lawn Maintenance",
+        "description": "Regular mowing, edging, aeration, and fertilization to keep your lawn lush, green, and healthy throughout the season."
+      },
+      "flowerBed": {
+        "title": "Flower Bed Maintenance",
+        "description": "Expert planting, mulching, weeding, and seasonal flower rotation to create stunning garden displays year-round."
+      },
+      "shrubs": {
+        "title": "Shrubs & Hedge Pruning",
+        "description": "Precision trimming and shaping of shrubs and hedges to maintain clean lines and promote healthy growth."
+      },
+      "cleanup": {
+        "title": "Spring & Fall Cleanup",
+        "description": "Comprehensive seasonal cleanup including leaf removal, debris clearing, and garden bed preparation for the next season."
+      },
+      "paver": {
+        "title": "Paver Walkway Installation",
+        "description": "Custom-designed paver walkways and patios that enhance your property's curb appeal and create inviting outdoor pathways."
+      }
+    },
+    "learnMore": "Learn More"
+  },
+  "gallery": {
+    "badge": "Our Transformations",
+    "title": "Before & After Gallery",
+    "description": "See the incredible transformations we've achieved for homeowners across Canada. Drag the slider to reveal the magic.",
+    "before": "Before",
+    "after": "After",
+    "projects": {
+      "project1": {
+        "title": "Complete Lawn Revival",
+        "location": "Montreal, QC"
+      },
+      "project2": {
+        "title": "Garden Bed Transformation",
+        "location": "Ottawa, ON"
+      },
+      "project3": {
+        "title": "Paver Walkway Installation",
+        "location": "Toronto, ON"
+      },
+      "project4": {
+        "title": "Hedge Sculpting Project",
+        "location": "Quebec City, QC"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "Client Stories",
+    "title": "What Our Clients Say",
+    "description": "Hear from homeowners who trusted us with their outdoor spaces.",
+    "items": [
+      {
+        "name": "Marie-Claire Dubois",
+        "location": "Montreal, QC",
+        "rating": 5,
+        "text": "G. Paysagement completely transformed our backyard. The attention to detail in the paver walkway is incredible. Our neighbors constantly ask who did the work!"
+      },
+      {
+        "name": "James Richardson",
+        "location": "Ottawa, ON",
+        "rating": 5,
+        "text": "We've been using their lawn maintenance service for 3 years now. Our lawn has never looked better. Professional, punctual, and always exceed expectations."
+      },
+      {
+        "name": "Sophie Tremblay",
+        "location": "Quebec City, QC",
+        "rating": 5,
+        "text": "The spring cleanup and flower bed redesign was phenomenal. They turned our neglected garden into a showpiece. Highly recommended for anyone looking for premium quality."
+      },
+      {
+        "name": "David Chen",
+        "location": "Toronto, ON",
+        "rating": 5,
+        "text": "Exceptional work on our hedge trimming and garden maintenance. The team is incredibly skilled and takes pride in their craft. Worth every penny."
+      },
+      {
+        "name": "Isabelle Gagnon",
+        "location": "Laval, QC",
+        "rating": 5,
+        "text": "From the initial consultation to the final result, the experience was seamless. Our new patio area has become our favorite spot. Thank you, G. Paysagement!"
+      }
+    ]
+  },
+  "booking": {
+    "badge": "Get Started",
+    "title": "Book Your Consultation",
+    "description": "Ready to transform your outdoor space? Fill out the form below and we'll get back to you within 24 hours.",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "email": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "phone": "Phone Number",
+      "phonePlaceholder": "(514) 000-0000",
+      "service": "Service Needed",
+      "servicePlaceholder": "Select a service",
+      "date": "Preferred Date",
+      "datePlaceholder": "Select a date",
+      "message": "Additional Details",
+      "messagePlaceholder": "Tell us about your project, property size, or any specific requirements...",
+      "submit": "Request Consultation",
+      "submitting": "Sending...",
+      "success": "Thank you! We'll contact you within 24 hours.",
+      "error": "Something went wrong. Please try again."
+    },
+    "services": {
+      "lawn": "Lawn Maintenance",
+      "flowerBed": "Flower Bed Maintenance",
+      "shrubs": "Shrubs & Hedge Pruning",
+      "cleanup": "Spring & Fall Cleanup",
+      "paver": "Paver Walkway Installation"
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "nameMin": "Name must be at least 2 characters",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "phoneRequired": "Phone number is required",
+      "serviceRequired": "Please select a service",
+      "dateRequired": "Please select a preferred date"
+    }
+  },
+  "serviceArea": {
+    "title": "Do We Serve Your Area?",
+    "description": "Enter your postal code to check if our premium landscaping services are available in your neighborhood.",
+    "placeholder": "e.g. H2X 1Y4",
+    "button": "Check Availability",
+    "served": "Great news! We serve your area. Book a consultation today!",
+    "notServed": "Unfortunately, we don't currently serve your area.",
+    "notServedHint": "We're expanding! Contact us to be notified when we arrive in your neighborhood.",
+    "tryAnother": "Try a different postal code"
+  },
+  "footer": {
+    "tagline": "Transforming outdoor spaces into living works of art since 2015.",
+    "quickLinks": "Quick Links",
+    "ourServices": "Our Services",
+    "contactUs": "Contact Us",
+    "home": "Home",
+    "about": "About",
+    "address": "Montreal, Quebec, Canada",
+    "phone": "(514) 555-0123",
+    "email": "info@gpaysagement.ca",
+    "hours": "Business Hours",
+    "weekdays": "Mon – Fri: 7:00 AM – 6:00 PM",
+    "saturday": "Saturday: 8:00 AM – 4:00 PM",
+    "sunday": "Sunday: Closed",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

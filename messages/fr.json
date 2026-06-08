@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "title": "G. Paysagement | Services d'Aménagement Paysager Premium",
+    "description": "Services professionnels d'aménagement paysager pour les propriétaires canadiens. Entretien de pelouse, design de jardin, installation de pavés et nettoyage saisonnier.",
+    "keywords": "aménagement paysager, entretien pelouse, jardin, installation pavés, taille haies, Canada"
+  },
+  "nav": {
+    "services": "Services",
+    "gallery": "Galerie",
+    "testimonials": "Témoignages",
+    "contact": "Contact",
+    "bookNow": "Soumission",
+    "languageToggle": "EN"
+  },
+  "hero": {
+    "badge": "Aménagement Paysager Premium Depuis 2015",
+    "titleLine1": "Transformez Votre",
+    "titleHighlight": "Espace Extérieur",
+    "titleLine2": "En Chef-d'Œuvre Vivant",
+    "description": "Des services d'aménagement paysager experts adaptés aux maisons canadiennes. Des pelouses luxuriantes aux allées élégantes, nous donnons vie à votre vision extérieure avec précision et soin.",
+    "ctaPrimary": "Prendre Rendez-vous",
+    "ctaSecondary": "Voir Nos Réalisations",
+    "stats": {
+      "years": "10+",
+      "yearsLabel": "Ans d'Expérience",
+      "projects": "500+",
+      "projectsLabel": "Projets Réalisés",
+      "rating": "5.0",
+      "ratingLabel": "Étoiles",
+      "clients": "350+",
+      "clientsLabel": "Clients Satisfaits"
+    }
+  },
+  "services": {
+    "badge": "Ce Que Nous Offrons",
+    "title": "Nos Services Professionnels",
+    "description": "De l'entretien régulier aux transformations complètes du paysage, nous offrons une qualité exceptionnelle à chaque niveau.",
+    "items": {
+      "lawn": {
+        "title": "Entretien de Pelouse",
+        "description": "Tonte régulière, bordure, aération et fertilisation pour garder votre pelouse luxuriante, verte et saine tout au long de la saison."
+      },
+      "flowerBed": {
+        "title": "Entretien de Plates-Bandes",
+        "description": "Plantation experte, paillage, désherbage et rotation saisonnière des fleurs pour créer des présentations de jardin époustouflantes toute l'année."
+      },
+      "shrubs": {
+        "title": "Taille d'Arbustes et Haies",
+        "description": "Taille et mise en forme de précision des arbustes et des haies pour maintenir des lignes nettes et favoriser une croissance saine."
+      },
+      "cleanup": {
+        "title": "Nettoyage Printemps & Automne",
+        "description": "Nettoyage saisonnier complet incluant le ramassage des feuilles, le déblayage des débris et la préparation des plates-bandes pour la prochaine saison."
+      },
+      "paver": {
+        "title": "Installation d'Allées en Pavés",
+        "description": "Allées et patios en pavés sur mesure qui rehaussent l'attrait de votre propriété et créent des sentiers extérieurs accueillants."
+      }
+    },
+    "learnMore": "En Savoir Plus"
+  },
+  "gallery": {
+    "badge": "Nos Transformations",
+    "title": "Galerie Avant & Après",
+    "description": "Découvrez les transformations incroyables que nous avons réalisées pour les propriétaires à travers le Canada. Glissez le curseur pour révéler la magie.",
+    "before": "Avant",
+    "after": "Après",
+    "projects": {
+      "project1": {
+        "title": "Revitalisation Complète de Pelouse",
+        "location": "Montréal, QC"
+      },
+      "project2": {
+        "title": "Transformation de Plates-Bandes",
+        "location": "Ottawa, ON"
+      },
+      "project3": {
+        "title": "Installation d'Allée en Pavés",
+        "location": "Toronto, ON"
+      },
+      "project4": {
+        "title": "Projet de Sculpture de Haies",
+        "location": "Ville de Québec, QC"
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "Témoignages Clients",
+    "title": "Ce Que Disent Nos Clients",
+    "description": "Écoutez les propriétaires qui nous ont confié leurs espaces extérieurs.",
+    "items": [
+      {
+        "name": "Marie-Claire Dubois",
+        "location": "Montréal, QC",
+        "rating": 5,
+        "text": "G. Paysagement a complètement transformé notre cour arrière. L'attention aux détails dans l'allée en pavés est incroyable. Nos voisins demandent constamment qui a fait le travail !"
+      },
+      {
+        "name": "James Richardson",
+        "location": "Ottawa, ON",
+        "rating": 5,
+        "text": "Nous utilisons leur service d'entretien de pelouse depuis 3 ans maintenant. Notre pelouse n'a jamais été aussi belle. Professionnels, ponctuels et dépassent toujours les attentes."
+      },
+      {
+        "name": "Sophie Tremblay",
+        "location": "Ville de Québec, QC",
+        "rating": 5,
+        "text": "Le nettoyage de printemps et la refonte des plates-bandes étaient phénoménaux. Ils ont transformé notre jardin négligé en une vitrine. Hautement recommandé pour quiconque recherche une qualité premium."
+      },
+      {
+        "name": "David Chen",
+        "location": "Toronto, ON",
+        "rating": 5,
+        "text": "Travail exceptionnel sur la taille de nos haies et l'entretien du jardin. L'équipe est incroyablement qualifiée et fière de son travail. Chaque centime en vaut la peine."
+      },
+      {
+        "name": "Isabelle Gagnon",
+        "location": "Laval, QC",
+        "rating": 5,
+        "text": "De la consultation initiale au résultat final, l'expérience a été parfaite. Notre nouveau coin patio est devenu notre endroit préféré. Merci, G. Paysagement !"
+      }
+    ]
+  },
+  "booking": {
+    "badge": "Commencer",
+    "title": "Réservez Votre Consultation",
+    "description": "Prêt à transformer votre espace extérieur ? Remplissez le formulaire ci-dessous et nous vous recontacterons dans les 24 heures.",
+    "form": {
+      "name": "Nom Complet",
+      "namePlaceholder": "Entrez votre nom complet",
+      "email": "Adresse Courriel",
+      "emailPlaceholder": "votre@courriel.com",
+      "phone": "Numéro de Téléphone",
+      "phonePlaceholder": "(514) 000-0000",
+      "service": "Service Souhaité",
+      "servicePlaceholder": "Sélectionnez un service",
+      "date": "Date Préférée",
+      "datePlaceholder": "Sélectionnez une date",
+      "message": "Détails Supplémentaires",
+      "messagePlaceholder": "Parlez-nous de votre projet, la taille de votre terrain, ou toute exigence spécifique...",
+      "submit": "Demander une Consultation",
+      "submitting": "Envoi en cours...",
+      "success": "Merci ! Nous vous contacterons dans les 24 heures.",
+      "error": "Une erreur s'est produite. Veuillez réessayer."
+    },
+    "services": {
+      "lawn": "Entretien de Pelouse",
+      "flowerBed": "Entretien de Plates-Bandes",
+      "shrubs": "Taille d'Arbustes et Haies",
+      "cleanup": "Nettoyage Printemps & Automne",
+      "paver": "Installation d'Allées en Pavés"
+    },
+    "validation": {
+      "nameRequired": "Le nom est requis",
+      "nameMin": "Le nom doit comporter au moins 2 caractères",
+      "emailRequired": "Le courriel est requis",
+      "emailInvalid": "Veuillez entrer une adresse courriel valide",
+      "phoneRequired": "Le numéro de téléphone est requis",
+      "serviceRequired": "Veuillez sélectionner un service",
+      "dateRequired": "Veuillez sélectionner une date préférée"
+    }
+  },
+  "serviceArea": {
+    "title": "Desservons-nous votre secteur ?",
+    "description": "Entrez votre code postal pour vérifier si nos services d'aménagement paysager premium sont disponibles dans votre quartier.",
+    "placeholder": "ex. H2X 1Y4",
+    "button": "Vérifier la Disponibilité",
+    "served": "Bonne nouvelle ! Nous desservons votre secteur. Réservez une consultation dès aujourd'hui !",
+    "notServed": "Malheureusement, nous ne desservons pas encore votre secteur.",
+    "notServedHint": "Nous sommes en expansion ! Contactez-nous pour être informé de notre arrivée dans votre quartier.",
+    "tryAnother": "Essayer un autre code postal"
+  },
+  "footer": {
+    "tagline": "Transformer les espaces extérieurs en œuvres d'art vivantes depuis 2015.",
+    "quickLinks": "Liens Rapides",
+    "ourServices": "Nos Services",
+    "contactUs": "Nous Contacter",
+    "home": "Accueil",
+    "about": "À Propos",
+    "address": "Montréal, Québec, Canada",
+    "phone": "(514) 555-0123",
+    "email": "info@gpaysagement.ca",
+    "hours": "Heures d'Ouverture",
+    "weekdays": "Lun – Ven : 7h00 – 18h00",
+    "saturday": "Samedi : 8h00 – 16h00",
+    "sunday": "Dimanche : Fermé",
+    "rights": "Tous droits réservés.",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation"
+  }
+}
