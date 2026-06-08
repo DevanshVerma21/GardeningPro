@@ -87,15 +87,19 @@ export async function POST(request: Request) {
       // Send the email via Resend
       try {
         const fromAddress = process.env.RESEND_FROM || "onboarding@resend.dev";
-        const res = await resend.emails.send({
+        const { data, error } = await resend.emails.send({
           from: `G. Paysagement <${fromAddress}>`,
           to: recipient,
           subject: subject,
           html: emailHtml,
         });
 
-        // Resend SDK returns the created message object (contains `id`) or throws on error
-        return NextResponse.json({ success: true, id: res?.id });
+        if (error) {
+          console.error("Resend API Error Response:", error);
+          return NextResponse.json({ error: error.message || error }, { status: 500 });
+        }
+
+        return NextResponse.json({ success: true, id: data?.id });
       } catch (err: any) {
         console.error("Resend API Exception:", err);
         // Provide a bit more context in the response for easier debugging
