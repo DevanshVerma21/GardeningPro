@@ -85,19 +85,25 @@ export async function POST(request: Request) {
 
     if (resend) {
       // Send the email via Resend
-      const { data, error } = await resend.emails.send({
-        from: "G. Paysagement <onboarding@resend.dev>",
-        to: recipient,
-        subject: subject,
-        html: emailHtml,
-      });
+      try {
+        const fromAddress = process.env.RESEND_FROM || "onboarding@resend.dev";
+        const res = await resend.emails.send({
+          from: `G. Paysagement <${fromAddress}>`,
+          to: recipient,
+          subject: subject,
+          html: emailHtml,
+        });
 
-      if (error) {
-        console.error("Resend API Error:", error);
-        return NextResponse.json({ error: error.message }, { status: 500 });
+        // Resend SDK returns the created message object (contains `id`) or throws on error
+        return NextResponse.json({ success: true, id: res?.id });
+      } catch (err: any) {
+        console.error("Resend API Exception:", err);
+        // Provide a bit more context in the response for easier debugging
+        return NextResponse.json(
+          { error: err?.message || "Resend API request failed", details: err },
+          { status: 500 }
+        );
       }
-
-      return NextResponse.json({ success: true, id: data?.id });
     } else {
       // Fallback for local development when RESEND_API_KEY is not set
       console.log("\n==================================================");
